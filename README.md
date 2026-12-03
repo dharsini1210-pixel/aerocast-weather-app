@@ -2,6 +2,20 @@
 
 A responsive, modern weather forecast web application built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS**, and **Lucide React**. Developed as **Project 5 (Weather App with API Integration)** for the Frontend Web Development Internship at **SkillInfyTech IT Solutions Private Limited**.
 
+## Live Demo
+- **Deployed App:** [https://aerocast-weather-app.vercel.app](https://aerocast-weather-app.vercel.app)
+
+## Screenshots
+
+### Desktop Dashboard
+![AeroCast Desktop Weather Dashboard](./public/screenshots/desktop-home.png)
+
+### Live Location Autocomplete
+![AeroCast Live Search Autocomplete](./public/screenshots/autocomplete-search.png)
+
+### Mobile Responsive View
+![AeroCast Mobile View](./public/screenshots/mobile-view.png)
+
 ## Features
 - **Global & Local Search with Live Autocomplete:** Search any city, town, or neighborhood worldwide with real-time type-to-search dropdown suggestions powered by the **Open-Meteo Geocoding API** and an **OpenStreetMap Nominatim API** fallback for smaller towns and villages.
 - **Current Weather & Atmospheric Metrics:** Displays live temperature, feels-like temperature, weather condition status, humidity, wind speed, max UV index, and surface pressure with clear location headers.
@@ -23,3 +37,10 @@ A responsive, modern weather forecast web application built with **Next.js (App 
    ```bash
    git clone [https://github.com/dharsini1210-pixel/aerocast-weather-app.git](https://github.com/dharsini1210-pixel/aerocast-weather-app.git)
    cd aerocast-weather-app
+
+Install dependencies:
+    npm install
+
+Run the development server:
+    npm run dev
+    Open http://localhost:3000 in your browser.
